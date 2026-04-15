@@ -1,0 +1,21 @@
+{
+  "name": "Web Tuner",
+  "short_name": "Tuner",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1a1b",
+  "theme_color": "#1a1a1b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Guitar_tuner_icon.svg/192px-Guitar_tuner_icon.svg.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Guitar_tuner_icon.svg/512px-Guitar_tuner_icon.svg.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
